@@ -1,1 +1,0 @@
-{"uuid":"8ef60181-3232-4108-8f55-6bf748ed7cb2","name":"All Test Suite","children":["6d0bb5ca-3c5a-4c1e-845b-477da77719c1"],"befores":[],"afters":[{"name":"CleanUP","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1703434444666,"stop":1703434444666}],"start":1703434404831,"stop":1703434444666}
