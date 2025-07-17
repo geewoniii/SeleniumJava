@@ -2,6 +2,7 @@ target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/ExportData/
+!**/allure-results/
 !**/src/test/**/target/
 
 ### IntelliJ IDEA ###
