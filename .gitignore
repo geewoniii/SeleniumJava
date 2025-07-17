@@ -1,18 +1,21 @@
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
-!**/ExportData/
-!**/allure-results/
 !**/src/test/**/target/
 
+# Allure test results & reports
+allure-results/
+allure-report/
+
+# Exported data (images, videos)
+ExportData/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
-*.iml
-*.ipr
+.idea
 
 ### Eclipse ###
 .apt_generated
